@@ -1,0 +1,7 @@
+{
+  "customer": "ABC Logistics",
+  "containers": 120,
+  "destination": "Germany",
+  "priority": "high",
+  "shipment_type": "bulk"
+}
