@@ -1,6 +1,6 @@
-def classify_customer(customer):
-    """Classify customer as 'premium' or 'standard' based on name."""
-    if "premium" in customer.lower() or "vip" in customer.lower():
+def identify_customer(data):
+    customer = data['customer'].lower()
+    if customer.startswith('abc'):
         return "premium"
     else:
         return "standard"
